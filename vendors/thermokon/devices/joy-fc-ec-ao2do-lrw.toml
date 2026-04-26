@@ -1,0 +1,17 @@
+[device]
+id = "2a1ed1a7-b608-4560-9044-e4e111130243"
+name = "JOY FC EC AO2DO LRW"
+description = """
+Fancoil Thermostat zur Ansteuerung von Gebläsekonvektoren mit EC Lüftern. Es ist sowohl für 2- und 4-Rohrsystemen geeignet. Es besitzt 2
+Relais und 1 Analogausgang 0-10V (Heizventil, Kühlventil und EC-Lüfter). Mit dem modernen Design kombiniert das Gerät ein 2,5“ LCD Display
+mit einer Touch-Oberfläche. Über die Parameter lassen sich 3 Zeitkanäle mit jeweils 4 Zeitabschnitten einstellen. Das Gerät ist konzipiert für die
+Montage in einer Unterputzdose."""
+
+[[device.firmware]]
+version = "1.0"
+profiles = ["EU868-1_0_3.toml"]
+codec = "joy-fancoil-ec-ao2do-temp.js"
+
+[device.metadata]
+product_url = "https://www.thermokon.de/direct/products/joy-fancoil-ec-ao2do-co2-temp-rh-lrw-schwarz"
+documentation_url = "https://www.thermokon.de/direct/alterra-base/mimes/get/b5cd69aa7f12ef9b5"

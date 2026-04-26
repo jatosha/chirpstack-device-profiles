@@ -1,0 +1,8 @@
+[vendor]
+id = "8d5adfe4-3bb0-4720-8ec5-70f2a53b4e57"
+name = "Thermokon"
+vendor_id = 923
+ouis = []
+
+[vendor.metadata]
+homepage = "https://www.thermokon.de/"
