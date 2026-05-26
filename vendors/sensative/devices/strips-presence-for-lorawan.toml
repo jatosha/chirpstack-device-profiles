@@ -1,0 +1,13 @@
+[device]
+id = "ef3576b8-1934-4b57-ab4b-aa260ca532dd"
+name = "Strips Presence for LoRaWAN"
+description = "Strips Presence for LoRaWAN is an innovative ultra-thin (3mm/0.117in) active IR occupancy sensor for smart offices and buildings. Strips Presence monitors the desk occupancy rate by measuring objects and people within close range (configurable up to 50cm/19in). It can be mounted invisibly or highly discreetly and is very suitable for office applications such as hot-desking and similar services. "
+
+[[device.firmware]]
+version = "1.0.0"
+profiles = ["EU868-1_0_3.toml"]
+codec = "sensative-strips-decoder-chirpstack-v4.js"
+
+[device.metadata]
+product_url = "https://sensative.com/sensors/strips-sensors-for-lorawan/strips-presence-lorawan/"
+documentation_url = "https://sensative.com/product/presence/"

@@ -1,0 +1,8 @@
+[vendor]
+id = "18098ffa-dea6-45e6-9153-1f40d72a56c4"
+name = "Sensative"
+vendor_id = 625
+ouis = []
+
+[vendor.metadata]
+homepage = "https://sensative.com"

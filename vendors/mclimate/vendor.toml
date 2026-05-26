@@ -1,0 +1,8 @@
+[vendor]
+id = "d3d661e7-48ff-422a-8e1b-d95bdb2360cf"
+name = "MClimate"
+vendor_id = 824
+ouis = []
+
+[vendor.metadata]
+homepage = "https://mclimate.eu/"

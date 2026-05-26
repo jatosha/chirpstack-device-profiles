@@ -1,0 +1,13 @@
+[device]
+id = "6ee80041-33d3-492d-9595-e34ca8721758"
+name = "МClimate 16A Switch & Power Meter"
+description = "The MClimate 16A Switch & Power Meter LoRaWAN is a miniature device that features a wet 16A relay and an electricity meter inside. The device is small enough to fit behind most wall switches and outlets. The device has 4 terminals L, N, N, Lout, connecting and disconnecting Lout from Lin. The device operates in LoRaWAN Class C, features FUOTA (Firmware Upgrades Over The Air) and has overheating protection."
+
+[[device.firmware]]
+version = "1.0"
+profiles = ["EU868-1_0_3.toml"]
+codec = "MClimate-16ASPM.js"
+
+[device.metadata]
+product_url = "https://docs.mclimate.eu/mclimate-lorawan-devices/devices/mclimate-16a-switch-and-power-meter-lorawan-16aspm"
+documentation_url = "https://3940008670-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-McDr-jr9h3qA888r1Yp%2Fuploads%2Flllzo77CL0N3GsfW6i2s%2FMClimate-16ASPM-Datasheet.pdf?alt=media&token=8218249a-433f-4467-b0bf-594f996dddb4"
