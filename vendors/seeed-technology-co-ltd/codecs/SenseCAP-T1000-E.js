@@ -76,6 +76,7 @@ function unpack (messageValue) {
         let dataValue
         let dataObj = {}
         let packageLen
+        let scanCount
         switch (dataId) {
             case '1E':
                 packageLen = 26
@@ -195,6 +196,7 @@ function deserialize (dataId, dataValue) {
     let measurementArray = []
     let collectTime = 0
     let timestamp = parseInt((new Date()).getTime() / 1000)
+    let scanMax = 0
     switch (dataId) {
         case '1E':
             measurementArray = [

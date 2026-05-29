@@ -80,12 +80,12 @@ function getMyDate(str) {
 	if (str > 9999999999) c_Date = new Date(parseInt(str));
 	else c_Date = new Date(parseInt(str) * 1000);
 
-	var c_Year = c_Date.getFullYear(),
-		c_Month = c_Date.getMonth() + 1,
-		c_Day = c_Date.getDate(),
-		c_Hour = c_Date.getHours(),
-		c_Min = c_Date.getMinutes(),
-		c_Sen = c_Date.getSeconds();
+	var c_Year = c_Date.getFullYear();
+	var c_Month = c_Date.getMonth() + 1;
+	var c_Day = c_Date.getDate();
+	var c_Hour = c_Date.getHours();
+	var c_Min = c_Date.getMinutes();
+	var c_Sen = c_Date.getSeconds();
 	var c_Time =
 		c_Year +
 		"-" +

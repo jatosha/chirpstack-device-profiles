@@ -346,7 +346,7 @@ function encodeDownlink(input) {
 
                 case "sendCustomHexCommand":
                     var sendCustomHexCommand = input.data.sendCustomHexCommand;
-                    for (i = 0; i < sendCustomHexCommand.length; i += 2) {
+                    for (var i = 0; i < sendCustomHexCommand.length; i += 2) {
                         var byte = parseInt(sendCustomHexCommand.substr(i, 2), 16);
                         bytes.push(byte);
                     }
