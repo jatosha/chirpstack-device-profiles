@@ -1,0 +1,13 @@
+[device]
+id = "ac17dbe4-ae41-4472-9296-1a634123613b"
+name = "Passage People Counter - VS350"
+description = "With bi-directional detection using dual PIR sensors, the passage people counter brings applicable accuracy and redefines the way you track foot traffic in a cost-effective way."
+
+[[device.firmware]]
+version = "1.0.0"
+profiles = ["EU868-1_0_3.toml"]
+codec = "vs350.js"
+
+[device.metadata]
+product_url = "https://www.milesight.com/iot/product/lorawan-sensor/vs350"
+documentation_url = "https://www.milesight.com/iot/product/lorawan-sensor/vs350"

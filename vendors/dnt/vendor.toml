@@ -1,0 +1,8 @@
+[vendor]
+id = "a1684957-09bc-4966-8b21-2b3512571df9"
+name = "dnt Innovation GmbH"
+vendor_id = 865
+ouis = []
+
+[vendor.metadata]
+homepage = "https://dnt.de/"

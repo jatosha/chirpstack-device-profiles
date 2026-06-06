@@ -1,0 +1,13 @@
+[device]
+id = "ec9aba56-0a0e-4a4e-ae0c-8ba99948d2db"
+name = "dnt-LW-eTRV-C"
+description = "dnt LW-eTRV-C LoRaWAN Heizkörperthermostat bedienbar"
+
+[[device.firmware]]
+version = "1.0.0"
+profiles = ["EU868-1_0_3.toml"]
+codec = "dnt_lw_etrv_c.js"
+
+[device.metadata]
+product_url = "https://dnt.de/produkte/dnt-lorawan-heizkoerperthermostat-bedienbar-dnt-lw-etrv-c/"
+documentation_url = "https://dnt.de/produkte/dnt-lorawan-heizkoerperthermostat-bedienbar-dnt-lw-etrv-c/"

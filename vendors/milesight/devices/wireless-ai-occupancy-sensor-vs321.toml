@@ -1,0 +1,13 @@
+[device]
+id = "bad80948-e986-4fca-a579-a90b58096a6d"
+name = "Wireless AI Occupancy Sensor - VS321"
+description = "VS321 is a battery-powered AI wireless occupancy sensor for occupancy detection, ambient light sensing, and environmental monitoring. With D2D and LoRaWAN® support, it enables smart automation such as lighting controls and remote management. Ideal for offices, meeting rooms, and campuses to enhance comfort, efficiency, and space utilization."
+
+[[device.firmware]]
+version = "1.0.0"
+profiles = ["EU868-1_0_3.toml"]
+codec = "vs321.js"
+
+[device.metadata]
+product_url = "https://www.milesight.com/iot/product/lorawan-sensor/vs321"
+documentation_url = "https://www.milesight.com/iot/product/lorawan-sensor/vs321"

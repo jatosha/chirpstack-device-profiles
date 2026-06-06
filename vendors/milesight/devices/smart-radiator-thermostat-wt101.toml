@@ -1,0 +1,16 @@
+[device]
+id = "c84fc0d3-9c13-4d06-a204-1d583b211367"
+name = "Smart Radiator Thermostat - WT101"
+description = """
+Surpassing traditional thermostats with fixed setpoints, Milesight Smart Radiator Thermostat WT10x delivers dynamic precision. By monitoring real-time room temperature, it automatically adjusts the valve opening to regulate the exact amount of hot water.
+
+This smart mechanism ensures consistent comfort and superior energy efficiency."""
+
+[[device.firmware]]
+version = "1.0.0"
+profiles = ["EU868-1_0_3.toml"]
+codec = "wt101.js"
+
+[device.metadata]
+product_url = "https://www.milesight.com/iot/product/lorawan-sensor/wt101"
+documentation_url = "https://www.milesight.com/iot/product/lorawan-sensor/wt101"

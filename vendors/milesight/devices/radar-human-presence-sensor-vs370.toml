@@ -1,0 +1,13 @@
+[device]
+id = "88e41d06-3f43-4c16-bf1a-4b104839a5e9"
+name = "Radar Human Presence Sensor - VS370"
+description = "VS370 Radar Human Presence Sensor combines 24GHz radar and PIR to deliver high-precision, reliable occupancy detection, making it an essential component of smart office and smart building solutions, without lighting limitations or privacy concerns."
+
+[[device.firmware]]
+version = "1.0.0"
+profiles = ["EU868-1_0_3.toml"]
+codec = "vs370.js"
+
+[device.metadata]
+product_url = "https://www.milesight.com/iot/product/lorawan-sensor/vs370"
+documentation_url = "https://www.milesight.com/iot/product/lorawan-sensor/vs370"

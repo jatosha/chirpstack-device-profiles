@@ -1,0 +1,13 @@
+[device]
+id = "56371f36-415b-493f-8fe2-e9a4ab01f2ff"
+name = "PIR & Light Sensor - WS202"
+description = "Uniting Human Presence and Brightness Detection for Smart Control"
+
+[[device.firmware]]
+version = "1.0.0"
+profiles = ["EU868-1_0_3.toml"]
+codec = "ws202.js"
+
+[device.metadata]
+product_url = "https://www.milesight.com/iot/product/lorawan-sensor/ws202"
+documentation_url = "https://www.milesight.com/iot/product/lorawan-sensor/ws202"
