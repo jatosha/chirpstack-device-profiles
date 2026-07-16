@@ -1,0 +1,13 @@
+[device]
+id = "7b2e44dc-5572-446d-85b7-08c11b678b74"
+name = "lht52"
+description = "The Dragino LHT52 Temperature & Humidity sensor is a Long Range LoRaWAN Sensor. It includes a built-in Temperature & Humidity sensor and has a USB Type-C sensor connector to connect to external sensors such as an external temperature sensor."
+
+[[device.firmware]]
+version = "1.0.0"
+profiles = ["EU868-1_0_3.toml"]
+codec = "lht52.js"
+
+[device.metadata]
+product_url = "https://www.dragino.com/products/temperature-humidity-sensor/item/199-lht52.html"
+documentation_url = "https://github.com/dragino/dragino-end-node-decoder/tree/main/LHT52"
