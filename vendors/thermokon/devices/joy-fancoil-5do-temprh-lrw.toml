@@ -1,0 +1,15 @@
+[device]
+id = "ea41dcb4-b000-4377-9f17-677b602eceb4"
+name = "JOY Fancoil 5DO Temp_rH LRW"
+description = """
+Fancoil-Regler, Raumregler Temperatur, Feuchte | Aktiv, LoRaWAN® (868 MHz), Schaltkontakt | Raumklimasteuerung, Messwerterfassung
+2x Schließerkontakt, 1x Heizen, 1x Kühlen, Last max. 500 mA (240 V, Triac), 3x Schließerkontakt, Lüfterstufen, Last max. 3 A"""
+
+[[device.firmware]]
+version = "1.0.0"
+profiles = ["EU868-1_0_3.toml"]
+codec = "joy-fancoil-5do-temp-rh.js"
+
+[device.metadata]
+product_url = "https://www.thermokon.de/direct/products/joy-fancoil-5do-temp-rh-lrw-weiss"
+documentation_url = "https://www.thermokon.de/direct/alterra-base/mimes/get/32fd69aa7f12c5845"
